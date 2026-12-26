@@ -1,0 +1,17 @@
+name: PeachAdBlock
+options:
+  bundleIdPrefix: com.cameron
+targets:
+  PeachAdBlock:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [PeachAdBlock]
+    dependencies: [{target: PeachAdBlockExtension}]
+  PeachAdBlockExtension:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [PeachAdBlockExtension]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.cameron.peachadblock.extension

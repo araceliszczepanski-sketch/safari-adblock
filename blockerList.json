@@ -1,0 +1,803 @@
+[
+  {
+    "trigger": {
+      "url-filter": ".*doubleclick[.]net.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*googlesyndication[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*googleadservices[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*google-analytics[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*adservice[.]google[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*pagead2[.]googlesyndication[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*cpro[.]baidu[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*pos[.]baidu[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*hm[.]baidu[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*union[.]baidu[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*e[.]qq[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*gdt[.]qq[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*ad[.]qq[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*pangolin-sdk-toutiao[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*ad[.]toutiao[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*ads[.]tiktok[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*analytics[.]tiktok[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*c[.]clarity[.]ms.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*connect[.]facebook[.]net.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*ads[.]yahoo[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*adnxs[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*adsrvr[.]org.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*amazon-adsystem[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*taboola[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*outbrain[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*mgid[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*popads[.]net.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*propellerads[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*exoclick[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*juicyads[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*trafficjunky[.]net.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*adsterra[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*hilltopads[.]net.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*onclickads[.]net.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*revcontent[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*criteo[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*rubiconproject[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*pubmatic[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*openx[.]net.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*smartadserver[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*adsafeprotected[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*moatads[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*scorecardresearch[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*quantserve[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*hotjar[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*mixpanel[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*amplitude[.]com.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*segment[.]io.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*sentry[.]io.*",
+      "resource-type": [
+        "script",
+        "image",
+        "media",
+        "raw",
+        "document",
+        "style-sheet"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*"
+    },
+    "action": {
+      "type": "css-display-none",
+      "selector": ".ad, .ads, .advertisement, .ad-banner, .banner-ad, #ad, #ads, [class*='ad-container'], [id*='google_ads'], ins.adsbygoogle, .popup-ad, .float-ad, .sponsored, .promoted-content"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*"
+    },
+    "action": {
+      "type": "block-cookies"
+    }
+  }
+]
